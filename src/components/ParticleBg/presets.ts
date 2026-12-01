@@ -32,7 +32,7 @@ export const PROFILE_PRESET: ParticlePreset = {
 		count: '1600',
 		force: '6.5',
 		'draw-style': 'dots trail streak links mono dots dots',
-		background: '#000000', // 曜日テーマ (Blueprint Contrast dark) の bg
+		background: '#000000', // 曜日テーマ (Contrast dark) の bg
 		// 6 つのグリフを読めるだけの間。3 つの時は 0.9 秒で足りたが、2 段だと目で追う量が倍になる
 		'hold-ms': '1200',
 	},

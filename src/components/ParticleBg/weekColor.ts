@@ -1,5 +1,5 @@
-// 曜日テーマの色。正本は elzup/blueprint-theme の src/tokens.ts (Blueprint Contrast の dark と `DAYS` の dark 側)。
-// blueprint-theme は未公開で package として引けないので値を写している。向こうを変えたらここも合わせる。
+// 曜日テーマの色。正本は elzup/colorole の src/tokens.ts と groups/week.json (Contrast の dark と `DAYS` の dark 側)。
+// colorole は未公開で package として引けないので値を写している。向こうを変えたらここも合わせる。
 // 曜日テーマは「accent だけ曜日色に替え、下地・文字・意味色は固定」なので、粒子もその組で塗る
 export const THEME = {
 	bg: '#000000',
