@@ -20,6 +20,8 @@ type Product = {
 	url: string
 	urlLive: boolean
 	description: string
+	/** Notion の Detail。モーダルに出す 3 行程度の説明 (改行区切り) */
+	detail: string
 	filename: string
 	tags: string[]
 	size: ProductSize
@@ -86,6 +88,9 @@ function extractProduct(page: PageObjectResponse): Product | null {
 	const description =
 		descProp?.type === 'rich_text' ? richTextToPlain(descProp.rich_text) : ''
 
+	const detailProp = props['Detail']
+	const detail = detailProp?.type === 'rich_text' ? richTextToPlain(detailProp.rich_text).trim() : ''
+
 	const tagsProp = props['Tags']
 	const tags =
 		tagsProp?.type === 'multi_select'
@@ -111,7 +116,7 @@ function extractProduct(page: PageObjectResponse): Product | null {
 	const oopartsProp = props['ooparts']
 	const ooparts = oopartsProp?.type === 'checkbox' && oopartsProp.checkbox
 
-	return { title, url, urlLive, description, filename, tags, size, hasImage, imageFit, ooparts }
+	return { title, url, urlLive, description, detail, filename, tags, size, hasImage, imageFit, ooparts }
 }
 
 async function main() {
@@ -152,6 +157,17 @@ async function main() {
 	const placed = computeGridLayout(products, 4)
 	const output = generateDataFile(placed)
 	const outPath = resolve(__dirname, '../src/api/products.ts')
+	// products.ts が正本 (D-0026)。Notion に無い作品や kind / githubUrl / detail 等の項目を持つので、
+	// 丸ごと上書きすると消える。消える作品があるときは FORCE=1 が無い限り書き込まない
+	const current = readFileSync(outPath, 'utf-8')
+	const lost = [...current.matchAll(/^\t\ttitle: (".*"),$/gm)]
+		.map((m) => JSON.parse(m[1]) as string)
+		.filter((title) => !products.some((p) => p.title === title))
+	if (lost.length > 0 && process.env.FORCE !== '1') {
+		console.error(`✗ products.ts の ${lost.length} 作品が消えるため中止: ${lost.join(', ')}`)
+		console.error('  products.ts が正本。Notion から上書きしたいときだけ FORCE=1 で実行する')
+		process.exit(1)
+	}
 	writeFileSync(outPath, output, 'utf-8')
 	console.log(`Written to ${outPath}`)
 }
@@ -236,6 +252,7 @@ function generateDataFile(products: Product[]): string {
 		lines.push(`\t\turl: ${JSON.stringify(p.url)},`)
 		lines.push(`\t\turlLive: ${p.urlLive},`)
 		lines.push(`\t\tdescription: ${JSON.stringify(p.description)},`)
+		if (p.detail) lines.push(`\t\tdetail: ${JSON.stringify(p.detail)},`)
 		lines.push(`\t\tfilename: ${JSON.stringify(p.filename)},`)
 		lines.push(`\t\ttags: ${JSON.stringify(p.tags)},`)
 		lines.push(`\t\tsize: ${JSON.stringify(p.size)},`)
