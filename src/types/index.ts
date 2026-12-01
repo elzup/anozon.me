@@ -50,4 +50,8 @@ export type Category = {
 export type HobbyImage = {
 	src: string
 	href: string
+	/** カード下部の題名 */
+	title: string
+	/** 題名の下の小さい補足 (ジャンルなど) */
+	caption?: string
 }

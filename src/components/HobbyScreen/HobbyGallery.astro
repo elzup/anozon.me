@@ -1,17 +1,24 @@
 ---
-import LinkButton from '../LinkButton/index.astro'
+import { Icon } from 'astro-icon/components'
 import { hobbyImages } from '../../api/data'
+import { CARD_WIDTHS, responsiveAttrs } from '../../lib/responsiveImage'
+
+const isExternal = (href: string) => /^https?:\/\//.test(href)
 ---
 
 <div class="gallery">
 	{
 		hobbyImages.map((hi) => (
-			<div class="box">
-				<img src={hi.src} alt="" width="400" height="400" loading="lazy" decoding="async" />
-				<div class="link-box">
-					<LinkButton href={hi.href} />
+			<a class="card" href={hi.href} target={isExternal(hi.href) ? '_blank' : undefined} rel={isExternal(hi.href) ? 'noopener noreferrer' : undefined}>
+				<div class="thumb">
+					<img {...responsiveAttrs(hi.src, CARD_WIDTHS)} sizes="(max-width: 600px) 50vw, 240px" alt={hi.title} width="400" height="400" loading="lazy" decoding="async" />
 				</div>
-			</div>
+				<div class="info">
+					<span class="title">{hi.title}</span>
+					{hi.caption && <span class="caption">{hi.caption}</span>}
+					<Icon name="ic:round-arrow-outward" class="arrow" aria-hidden="true" />
+				</div>
+			</a>
 		))
 	}
 </div>
@@ -24,27 +31,83 @@ import { hobbyImages } from '../../api/data'
 		margin-top: 24px;
 	}
 
-	.box {
-		position: relative;
+	.card {
+		display: flex;
+		flex-direction: column;
 		border-radius: 8px;
 		overflow: hidden;
-		aspect-ratio: 1;
-		background: #f0f0f0;
-		transition: transform 0.2s ease;
+		background: #fff;
+		color: #222;
+		box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+		transition:
+			transform 0.2s ease,
+			box-shadow 0.2s ease;
 		&:hover {
-			transform: scale(1.03);
+			transform: translateY(-2px);
+			box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
+			/* 共通の a:hover 等に色を奪われないよう白地・暗い文字を明示 */
+			background: #fff;
+			color: #222;
+		}
+		&:focus-visible {
+			outline: 2px solid #333;
+			outline-offset: 2px;
 		}
 	}
 
+	.thumb {
+		aspect-ratio: 1;
+		background: #f0f0f0;
+		overflow: hidden;
+	}
+
 	img {
+		display: block;
 		width: 100%;
 		height: 100%;
 		object-fit: cover;
+		transition: transform 0.3s ease;
 	}
 
-	.link-box {
+	.card:hover img {
+		transform: scale(1.04);
+	}
+
+	.info {
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		gap: 2px;
+		padding: 8px 28px 8px 10px;
+		border-top: 1px solid #eee;
+	}
+
+	.title {
+		font-size: 0.8rem;
+		font-weight: 700;
+		line-height: 1.3;
+		overflow: hidden;
+		white-space: nowrap;
+		text-overflow: ellipsis;
+	}
+
+	.caption {
+		font-size: 0.68rem;
+		color: #777;
+		line-height: 1.3;
+	}
+
+	.arrow {
 		position: absolute;
-		bottom: 8px;
+		top: 50%;
 		right: 8px;
+		width: 16px;
+		height: 16px;
+		translate: 0 -50%;
+		color: #999;
+	}
+
+	.card:hover .arrow {
+		color: #333;
 	}
 </style>

@@ -132,7 +132,10 @@ export const categories: Category[] = [
 			{ name: '競プロ' },
 			{ name: 'CTF' },
 			{ name: 'Hash' },
-			{ name: 'メモリースポーツ' },
+			{
+				name: 'メモリースポーツ',
+				notes: [{ text: '種目: トランプ, 数列, バイナリ, 円周率' }],
+			},
 			{
 				name: '---',
 				notes: [
@@ -152,18 +155,39 @@ export const categories: Category[] = [
 
 export const hobbyImages: HobbyImage[] = [
 	{
-		href: 'http://elzup.tumblr.com/post/94053042729/hill-home',
+		title: '文京認定会 2026',
+		caption: 'メモリースポーツ + キューブ',
+		// 証書: スピードキュービング四段・円周率記憶 100 桁 3 位・曜日計算 3 位・トランプ記憶 5 級
+		href: 'https://note.com/anozon/n/n76910e229ec4',
+		src: '/static/certificates-2026.webp',
+	},
+	{
+		title: 'Hill Home',
+		caption: 'Minecraft 建築',
+		href: 'https://anozon10.tumblr.com/tagged/minecraft',
 		src: 'https://78.media.tumblr.com/96beaf0b70a8c3243b330258e1c2234a/tumblr_mju3wk5R9M1s8i4rbo1_400.png',
 	},
 	{
-		href: 'http://elzup.tumblr.com/post/94053031074/underground-church',
+		title: 'Underground Church',
+		caption: 'Minecraft 建築',
+		href: 'https://anozon10.tumblr.com/tagged/minecraft',
 		src: 'https://78.media.tumblr.com/9001a99623807ab9256c74a0ceeb0e02/tumblr_mju3qz2Qh41s8i4rbo4_400.png',
 	},
 	{
+		title: 'N-ZAP 金旗',
+		caption: 'Splatoon2',
 		href: 'https://anozon10.tumblr.com/post/177571882212/n-zap-%E9%87%91%E6%97%97',
 		src: 'https://78.media.tumblr.com/ab2ed8a26b0dbdd22e0ee433676c1c1b/tumblr_peayivCR3W1xe6l2po2_r1_400.jpg',
 	},
 	{
+		title: 'Splatoon3 戦績',
+		caption: '最高 XP 2677.9 / ベストナイン 5452 位',
+		href: '/static/splatoon3-records.webp',
+		src: '/static/splatoon3-records.webp',
+	},
+	{
+		title: 'Screw Cube',
+		caption: 'ルービックキューブ',
 		href: 'http://elzup.tumblr.com/post/94061387089/screw-cube',
 		src: 'https://78.media.tumblr.com/a762d2eb61576016d07652950699ed06/tumblr_n9xs891xSC1ttrer8o1_640.jpg',
 	},
