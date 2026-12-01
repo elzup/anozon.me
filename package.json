@@ -12,6 +12,7 @@
 		"lint": "oxlint src --ignore-pattern '*.astro'",
 		"sync:pull": "env -u NOTION_SECRET -u NOTION_TARGET_DB bun --env-file=.env script/loadProducts.ts",
 		"sync:push": "env -u NOTION_SECRET -u NOTION_TARGET_DB bun --env-file=.env script/pushProducts.ts",
+		"sync:tumblr": "bun script/importTumblrExport.ts",
 		"prepare": "husky"
 	},
 	"dependencies": {

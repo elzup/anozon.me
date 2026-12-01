@@ -1,0 +1,16 @@
+---
+import GalleryPage from '../../components/Gallery/GalleryPage.astro'
+import { tumblrPosts } from '../../api/tumblrPosts'
+import { galleryTags, postsForTag } from '../../api/galleryTags'
+import type { GalleryTag } from '../../api/galleryTags'
+
+// minecraft は専用ページ (minecraft.astro) があるので除外
+export const getStaticPaths = () =>
+	galleryTags
+		.filter((tag) => tag.slug !== 'minecraft')
+		.map((tag) => ({ params: { tag: tag.slug }, props: { tag } }))
+
+const { tag } = Astro.props as { tag: GalleryTag }
+---
+
+<GalleryPage title={tag.title} posts={postsForTag(tumblrPosts, tag)} />

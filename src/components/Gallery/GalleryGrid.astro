@@ -1,0 +1,89 @@
+---
+import type { GalleryPost } from '../../types'
+import { CARD_WIDTHS, MODAL_WIDTHS, originalUrl, responsiveAttrs } from '../../lib/responsiveImage'
+
+export interface Props {
+	posts: GalleryPost[]
+	/** wide: Minecraft のような横長スクショを大きく見せる専用レイアウト */
+	variant?: 'square' | 'wide'
+}
+const { posts, variant = 'square' } = Astro.props
+
+// sizes は列の実寸に合わせる。square は最小 180px 列、wide は 1〜2 列
+const LAYOUT = {
+	square: { widths: CARD_WIDTHS, sizes: '(max-width: 600px) 50vw, 240px' },
+	wide: { widths: MODAL_WIDTHS, sizes: '(max-width: 768px) 100vw, 50vw' },
+} as const
+const { widths, sizes } = LAYOUT[variant]
+
+const items = posts.flatMap((post) =>
+	post.images.map((original) => ({ post, original, ...responsiveAttrs(original, widths) }))
+)
+---
+
+{
+	items.length === 0 ? (
+		<p class="empty">準備中</p>
+	) : (
+		<div class="gallery" data-variant={variant}>
+			{items.map(({ post, original, src, srcset }) => (
+				<a class="box" href={post.originalUrl || originalUrl(original)} target="_blank" rel="noopener noreferrer">
+					<img src={src} srcset={srcset} sizes={sizes} alt={post.title} loading="lazy" decoding="async" />
+					{post.title && <span class="caption">{post.title}</span>}
+				</a>
+			))}
+		</div>
+	)
+}
+
+<style>
+	.gallery {
+		display: grid;
+		gap: 12px;
+		&[data-variant='square'] {
+			grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+			.box {
+				aspect-ratio: 1;
+			}
+		}
+		&[data-variant='wide'] {
+			grid-template-columns: repeat(auto-fill, minmax(min(100%, 480px), 1fr));
+			.box {
+				aspect-ratio: 16 / 9;
+			}
+		}
+	}
+
+	.box {
+		position: relative;
+		display: block;
+		border-radius: 8px;
+		overflow: hidden;
+		background: #f0f0f0;
+		transition: transform 0.2s ease;
+		&:hover {
+			transform: scale(1.02);
+		}
+	}
+
+	img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+
+	.caption {
+		position: absolute;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		padding: 6px 10px;
+		font-size: 0.85rem;
+		color: #fff;
+		background: linear-gradient(transparent, rgba(0, 0, 0, 0.6));
+	}
+
+	.empty {
+		color: #888;
+	}
+</style>

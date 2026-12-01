@@ -1,0 +1,18 @@
+---
+import GalleryPage from '../../components/Gallery/GalleryPage.astro'
+import { minecraftBuilds } from '../../api/minecraftBuilds'
+import { tumblrPosts } from '../../api/tumblrPosts'
+import { galleryTags, postsForTag } from '../../api/galleryTags'
+
+const tag = galleryTags.find((t) => t.slug === 'minecraft')!
+---
+
+<GalleryPage title={tag.title} posts={postsForTag([...minecraftBuilds, ...tumblrPosts], tag)} variant="wide">
+	<p class="lead">建築勢 @elzup の作品</p>
+</GalleryPage>
+
+<style>
+	.lead {
+		color: #555;
+	}
+</style>

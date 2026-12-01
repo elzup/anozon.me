@@ -55,3 +55,16 @@ export type HobbyImage = {
 	/** 題名の下の小さい補足 (ジャンルなど) */
 	caption?: string
 }
+
+export type GalleryPost = {
+	/** Tumblr の投稿 ID。画像ファイル名の prefix にも使う */
+	id: string
+	title: string
+	blog: string
+	tags: string[]
+	/** ISO-8601 */
+	date: string
+	originalUrl: string
+	/** /static/tumblr/ 配下の画像 URL (script/loadTumblrPosts.ts が DL) */
+	images: string[]
+}
