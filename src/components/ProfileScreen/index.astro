@@ -1,12 +1,16 @@
 ---
 import Screen from '../Screen/index.astro'
+import { responsiveAttrs } from '../../lib/responsiveImage'
+
+// 表示は 120px (スマホ 90px) なので 480 幅の webp (約 17KB) で足りる。元の PNG は 230KB あり、スマホで最後まで読み込み中に見えていた
+const avatar = responsiveAttrs('/static/anozon-v2.png', [480])
 ---
 
 <Screen id="profile" title="Profile" description="自己紹介">
 	<div class="container">
 		<div class="avatar-row">
 			<div class="avatar">
-				<img src="/static/anozon-v2.png" alt="anozon icon" width="512" height="512" decoding="async" />
+				<img {...avatar} alt="anozon icon" width="120" height="120" decoding="async" />
 			</div>
 		</div>
 		<div class="name-badge">
@@ -38,6 +42,8 @@ import Screen from '../Screen/index.astro'
 		border-radius: 50%;
 		overflow: hidden;
 		border: 3px solid #dcdcdc;
+		/* 画像が届くまで空の白丸に見えないよう、アイコンに近い地色を敷く */
+		background: #e8e8e8;
 		transition: transform 0.3s ease, border-color 0.3s ease;
 		&:hover {
 			transform: scale(1.08);
