@@ -2,6 +2,8 @@
 // カードの媒体部分 (16:10)。カードとモーダル (画像の無い作品のヒーロー) で共有する
 import { CARD_WIDTHS, responsiveAttrs } from '../../lib/responsiveImage'
 import type { Product } from '../../types'
+import { cardExampleOf } from '../../api/packageExamples'
+import CodeExampleView from '../CodeExample/index.astro'
 export interface Props {
 	product: Product
 }
@@ -14,6 +16,10 @@ const hasIcon = !!product.iconFilename
 const imageFit = product.imageFit ?? 'cover'
 const packageName = product.packageName ?? product.title
 const extensionId = product.extensionId ?? product.title
+// 入出力例があればサムネは README 画像より例を優先する (図の方が伝わるものは cardExampleOf が除外)
+const example = cardExampleOf(product)
+// S 以下の小さいカードは 16:10 だと例の 2 行に対して縦が余るので、横長にして npm i の行も省く
+const isCompact = product.size === 'S' || product.size === 'XS'
 
 const mainImage = responsiveAttrs(`/static/${product.filename}`, CARD_WIDTHS)
 // カードの媒体は最大 ~320px 幅 (ProductGallery の L 列)。スマホは 2 列前後
@@ -26,7 +32,17 @@ const placeholderBg = `hsl(${hue}, 25%, 92%)`
 const placeholderColor = `hsl(${hue}, 30%, 35%)`
 ---
 
-{isPackage && hasImage && (
+{isPackage && example && (
+	<div class:list={['media pkg-media pkg-media-io', isCompact && 'is-compact']}>
+		<div class="pkg-bar">
+			<span class="pkg-badge">npm</span>
+			<span class="pkg-dots"><i></i><i></i><i></i></span>
+		</div>
+		<CodeExampleView example={example} variant={isCompact ? 'card-compact' : 'card'} />
+		{!isCompact && <code class="pkg-cmd"><span class="pkg-prompt">$</span> npm i {packageName}</code>}
+	</div>
+)}
+{isPackage && !example && hasImage && (
 	<div class="media pkg-media-img">
 		<div class="pkg-bar pkg-bar-img">
 			<span class="pkg-badge">npm</span>
@@ -37,7 +53,7 @@ const placeholderColor = `hsl(${hue}, 30%, 35%)`
 		</div>
 	</div>
 )}
-{isPackage && !hasImage && (
+{isPackage && !example && !hasImage && (
 	<div class="media pkg-media">
 		<div class="pkg-bar">
 			<span class="pkg-badge">npm</span>
@@ -47,7 +63,7 @@ const placeholderColor = `hsl(${hue}, 30%, 35%)`
 	</div>
 )}
 {isVsCodeExtension && (
-	<div class="media vscode-media">
+	<div class:list={['media vscode-media', isCompact && 'is-compact']}>
 		<div class="vscode-mark">VS</div>
 		<div class="vscode-lines">
 			<span></span>
@@ -204,6 +220,26 @@ const placeholderColor = `hsl(${hue}, 30%, 35%)`
 	.pkg-prompt {
 		color: #5ce26a;
 		margin-right: 4px;
+	}
+
+	.pkg-media-io {
+		gap: 6px;
+	}
+
+	/* S の横長カード。比率で決めると列幅が広い画面で縦が余るので高さを固定する。
+	   72px = package の npm バー + 例 2 行、VS Code のマーク + install 行がちょうど入る高さ */
+	.media.is-compact {
+		aspect-ratio: auto;
+		height: 72px;
+	}
+
+	.vscode-media.is-compact {
+		padding: 8px 10px;
+		gap: 6px;
+	}
+
+	.pkg-media-io.is-compact {
+		justify-content: flex-start;
 	}
 
 	/* === Package with README image (framed) === */

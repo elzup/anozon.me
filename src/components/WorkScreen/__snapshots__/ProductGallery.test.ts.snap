@@ -7,6 +7,121 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="sections">
 <section class="sec">
 <div class="grid grid-L">
+<div class="card-wrapper" data-size="L" data-kind="app" data-pm-target="pm-particle-life-playground">
+<a href="https://elzup.github.io/particle-life-bg/" target="_blank" rel="noopener noreferrer" class="card-link" aria-haspopup="dialog">
+<article class="card">
+<div class="media fit-cover">
+<img src="/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/static/particle-life-playground.png" srcset="/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/static/particle-life-playground.png 480w, /cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/static/particle-life-playground.png 960w" class="astro-macrhtcw" sizes="(max-width: 600px) 50vw, 320px" alt="Particle Life Playground" width="16" height="10" loading="lazy" decoding="async">
+</div>
+<div class="info">
+<h4>Particle Life Playground</h4>
+<p>particle-life-bg のオプションを調整してコードを書き出す Playground</p>
+</div>
+</article>
+</a>
+<div class="link-icons">
+<a href="https://elzup.github.io/particle-life-bg/" target="_blank" rel="noopener noreferrer" class="ext-link" title="Web" aria-label="Particle Life Playground website">
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="10">
+</circle>
+<line x1="2" y1="12" x2="22" y2="12">
+</line>
+<path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+</path>
+</svg>
+</a>
+<a href="https://github.com/elzup/particle-life-bg" target="_blank" rel="noopener noreferrer" class="ext-link" title="GitHub" aria-label="Particle Life Playground on GitHub">
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+<path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z">
+</path>
+</svg>
+</a>
+</div>
+<dialog class="pm" id="pm-particle-life-playground" aria-labelledby="pm-particle-life-playground-title">
+<div class="pm-panel">
+<div class="pm-stage">
+<div class="pm-track" data-pm-track tabindex="-1">
+<figure class="pm-slide" data-pm-slide>
+<img src="/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/static/particle-life-playground.png" srcset="/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/static/particle-life-playground.png 960w, /cdn-cgi/image/width=1800,fit=scale-down,format=auto,quality=80/static/particle-life-playground.png 1800w" class="astro-3rjstelj" sizes="min(880px, 100vw)" alt="Particle Life Playground (1/5)" loading="lazy" decoding="async" width="16" height="10">
+</figure>
+<figure class="pm-slide" data-pm-slide>
+<img src="https://img.anozon.me/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/1-ja-desktop.png" srcset="https://img.anozon.me/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/1-ja-desktop.png 960w, https://img.anozon.me/cdn-cgi/image/width=1800,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/1-ja-desktop.png 1800w" class="astro-3rjstelj" sizes="min(880px, 100vw)" alt="Particle Life Playground (2/5)" loading="lazy" decoding="async" width="16" height="10">
+</figure>
+<figure class="pm-slide" data-pm-slide>
+<img src="https://img.anozon.me/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/2-en.png" srcset="https://img.anozon.me/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/2-en.png 960w, https://img.anozon.me/cdn-cgi/image/width=1800,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/2-en.png 1800w" class="astro-3rjstelj" sizes="min(880px, 100vw)" alt="Particle Life Playground (3/5)" loading="lazy" decoding="async" width="16" height="10">
+</figure>
+<figure class="pm-slide" data-pm-slide>
+<img src="https://img.anozon.me/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/3-ember.png" srcset="https://img.anozon.me/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/3-ember.png 960w, https://img.anozon.me/cdn-cgi/image/width=1800,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/3-ember.png 1800w" class="astro-3rjstelj" sizes="min(880px, 100vw)" alt="Particle Life Playground (4/5)" loading="lazy" decoding="async" width="16" height="10">
+</figure>
+<figure class="pm-slide" data-pm-slide>
+<img src="https://img.anozon.me/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/4-neon.png" srcset="https://img.anozon.me/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/4-neon.png 960w, https://img.anozon.me/cdn-cgi/image/width=1800,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/4-neon.png 1800w" class="astro-3rjstelj" sizes="min(880px, 100vw)" alt="Particle Life Playground (5/5)" loading="lazy" decoding="async" width="16" height="10">
+</figure>
+</div>
+<button type="button" class="pm-nav pm-prev" data-pm-prev aria-label="前の画像">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="m15 18-6-6 6-6">
+</path>
+</svg>
+</button>
+<button type="button" class="pm-nav pm-next" data-pm-next aria-label="次の画像">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="m9 18 6-6-6-6">
+</path>
+</svg>
+</button>
+<span class="pm-count" data-pm-count aria-live="polite">1 / 5</span>
+</div>
+<div class="pm-thumbs" aria-label="画像の選択">
+<button type="button" class="pm-thumb" data-pm-thumb="0" aria-label="1 枚目を表示" aria-current="true">
+<img src="/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/static/particle-life-playground.png" srcset="/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/static/particle-life-playground.png 480w" class="astro-3rjstelj" sizes="80px" alt="" loading="lazy" decoding="async">
+</button>
+<button type="button" class="pm-thumb" data-pm-thumb="1" aria-label="2 枚目を表示" aria-current="false">
+<img src="https://img.anozon.me/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/1-ja-desktop.png" srcset="https://img.anozon.me/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/1-ja-desktop.png 480w" class="astro-3rjstelj" sizes="80px" alt="" loading="lazy" decoding="async">
+</button>
+<button type="button" class="pm-thumb" data-pm-thumb="2" aria-label="3 枚目を表示" aria-current="false">
+<img src="https://img.anozon.me/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/2-en.png" srcset="https://img.anozon.me/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/2-en.png 480w" class="astro-3rjstelj" sizes="80px" alt="" loading="lazy" decoding="async">
+</button>
+<button type="button" class="pm-thumb" data-pm-thumb="3" aria-label="4 枚目を表示" aria-current="false">
+<img src="https://img.anozon.me/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/3-ember.png" srcset="https://img.anozon.me/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/3-ember.png 480w" class="astro-3rjstelj" sizes="80px" alt="" loading="lazy" decoding="async">
+</button>
+<button type="button" class="pm-thumb" data-pm-thumb="4" aria-label="5 枚目を表示" aria-current="false">
+<img src="https://img.anozon.me/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/4-neon.png" srcset="https://img.anozon.me/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/gallery/particle-life-playground/4-neon.png 480w" class="astro-3rjstelj" sizes="80px" alt="" loading="lazy" decoding="async">
+</button>
+</div>
+<div class="pm-body">
+<h3 id="pm-particle-life-playground-title">Particle Life Playground</h3>
+<p class="pm-desc">particle-life-bg のオプションを調整してコードを書き出す Playground</p>
+<div class="pm-detail">
+<p>particle-life-bg のオプションを画面で調整し、そのまま貼れるコードを書き出す。</p>
+<p>種類ごとの引力行列をエディタで編集できる。</p>
+<p>画面形式ごとのプレビューと負荷の目安を並べて確認できる。</p>
+</div>
+<ul class="pm-tags">
+<li>TypeScript</li>
+<li>Canvas</li>
+</ul>
+<div class="pm-links">
+<a href="https://elzup.github.io/particle-life-bg/" target="_blank" rel="noopener noreferrer" class="pm-link is-primary"> Web で開く <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 17 17 7M8 7h9v9">
+</path>
+</svg>
+</a>
+<a href="https://github.com/elzup/particle-life-bg" target="_blank" rel="noopener noreferrer" class="pm-link"> GitHub <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 17 17 7M8 7h9v9">
+</path>
+</svg>
+</a>
+</div>
+</div>
+<button type="button" class="pm-close" data-pm-close aria-label="閉じる">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+<path d="M18 6 6 18M6 6l12 12">
+</path>
+</svg>
+</button>
+</div>
+</dialog>
+</div>
 <div class="card-wrapper" data-size="L" data-kind="app" data-pm-target="pm-dentime">
 <a href="https://dentime.anozon.me/" target="_blank" rel="noopener noreferrer" class="card-link" aria-haspopup="dialog">
 <article class="card">
@@ -44,6 +159,10 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-dentime-title">Dentime</h3>
 <p class="pm-desc">時間割時刻管理ツール</p>
+<div class="pm-detail">
+<p>東京電機大学の時間割の時刻を表示するタイムボード。</p>
+<p>\`static/{id}.json\` を追加すると \`/p/{id}\` に別施設の時間割ページを作れる。</p>
+</div>
 <ul class="pm-tags">
 <li>PWA</li>
 <li>React</li>
@@ -131,6 +250,10 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-elzup-title">elzup.com</h3>
 <p class="pm-desc">大学時代の自分跡地</p>
+<div class="pm-detail">
+<p>大学時代に作った自分の web ページの跡地。</p>
+<p>React で作ったサイト。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 </ul>
@@ -188,6 +311,10 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-nozctf-title">nozctf</h3>
 <p class="pm-desc">Firebase で作った web 問題 CTF サイト</p>
+<div class="pm-detail">
+<p>Firebase で作った、web 問題を出題する CTF サイト。</p>
+<p>Next.js のフロントと Cloud Functions で構成し、OSS として公開している。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>TypeScript</li>
@@ -288,6 +415,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-code-explorer-title">Code Explorer</h3>
 <p class="pm-desc">コード探索・解析ツール</p>
+<div class="pm-detail">
+<p>貼り付けたテキストやファイルのバイト列を、hex・int・UTF-8 などで並べて解析するツール。</p>
+<p>Byte View と UTF-8 View でビットを色分けし、ホバーで全ビューの同じバイトが連動する。</p>
+<p>Packet View では struct 形式で型を並べてバイト列を読み、hex は URL と同期する。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>TypeScript</li>
@@ -378,6 +510,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-999-title">999</h3>
 <p class="pm-desc">メモリースポーツ用 3桁数字変換表作成ツール</p>
+<div class="pm-detail">
+<p>メモリースポーツの数字記憶で使う、000〜999 の変換表を作るための支援ツール。</p>
+<p>3 桁の数字ごとに覚えやすい日本語の単語を割り当て、エンコード品質をスコアリングする。</p>
+<p>Google Spreadsheet をデータベースとして使い、完成度の追跡と可視化を行う。</p>
+</div>
 <ul class="pm-tags">
 <li>TypeScript</li>
 <li>React</li>
@@ -435,6 +572,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-saikoron-title">Saikoron</h3>
 <p class="pm-desc">サイコロ作成・超汎用乱数ツール</p>
+<div class="pm-detail">
+<p>抽選リストをカスタムダイスとして作り、複数の表示モードで抽選する PWA。</p>
+<p>ルーレット・スロット・おみくじ・サイネージのモードを持ち、項目に重みを付けられる。</p>
+<p>抽選履歴を記録し、Google 認証で Firestore にクラウド同期する。</p>
+</div>
 <div class="pm-links">
 <a href="https://saikorone.web.app/" target="_blank" rel="noopener noreferrer" class="pm-link is-primary"> Web で開く <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
 <path d="M7 17 17 7M8 7h9v9">
@@ -478,6 +620,10 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-another-node-title">anozon.me</h3>
 <p class="pm-desc">プロフィールサイト</p>
+<div class="pm-detail">
+<p>anozon のプロフィールと作品をまとめたサイト。</p>
+<p>Astro で作っている。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 </ul>
@@ -527,6 +673,10 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-anozonblog-title">blog.anozon.me</h3>
 <p class="pm-desc">GitHub Actions+Pages で運用しているブログ</p>
+<div class="pm-detail">
+<p>GitHub Actions と GitHub Pages で運用している個人ブログ。</p>
+<p>Gatsby.js で作り、記事を Zenn 向けに書き出して同期するワークフローも持つ。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>Gatsby</li>
@@ -585,6 +735,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-pikuburu-memo-title">ピクブルMEMO</h3>
 <p class="pm-desc">ピクミンブルーム苗管理アプリ</p>
+<div class="pm-detail">
+<p>ピクミンブルームのデコピクミンの集め具合を、場所と色の組み合わせで記録するアプリ。</p>
+<p>レストランや駅などの場所ごとに各色を未取得・途中・取得済みと切り替えて残す。</p>
+<p>状態はブラウザの localStorage に保存し、PWA に対応する。</p>
+</div>
 <ul class="pm-tags">
 <li>PWA</li>
 <li>React</li>
@@ -643,6 +798,10 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-mitelop-title">Mitelop</h3>
 <p class="pm-desc">配信ガジェット</p>
+<div class="pm-detail">
+<p>配信画面に置くガジェットを作るブラウザ / PWA のツール。</p>
+<p>時計・タイマー・ストップウォッチ・カウンターなどのガジェットを個別ページで表示する。</p>
+</div>
 <ul class="pm-tags">
 <li>PWA</li>
 <li>React</li>
@@ -669,6 +828,105 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 </section>
 <section class="sec">
 <div class="grid grid-M">
+<div class="card-wrapper" data-size="M" data-kind="app" data-pm-target="pm-pondate">
+<a href="https://pondate.anozon.me/" target="_blank" rel="noopener noreferrer" class="card-link" aria-haspopup="dialog">
+<article class="card">
+<div class="media fit-cover">
+<img src="/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/static/pondate.png" srcset="/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/static/pondate.png 480w, /cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/static/pondate.png 960w" class="astro-macrhtcw" sizes="(max-width: 600px) 50vw, 320px" alt="ぽんだて" width="16" height="10" loading="lazy" decoding="async">
+</div>
+<div class="info">
+<h4>ぽんだて</h4>
+<p>献立と食材購入リスト生成アプリ</p>
+</div>
+</article>
+</a>
+<div class="link-icons">
+<a href="https://pondate.anozon.me/" target="_blank" rel="noopener noreferrer" class="ext-link" title="Web" aria-label="ぽんだて website">
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="10">
+</circle>
+<line x1="2" y1="12" x2="22" y2="12">
+</line>
+<path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+</path>
+</svg>
+</a>
+</div>
+<dialog class="pm" id="pm-pondate" aria-labelledby="pm-pondate-title">
+<div class="pm-panel">
+<div class="pm-stage">
+<div class="pm-track" data-pm-track tabindex="-1">
+<figure class="pm-slide" data-pm-slide>
+<img src="/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/static/pondate.png" srcset="/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/static/pondate.png 960w, /cdn-cgi/image/width=1800,fit=scale-down,format=auto,quality=80/static/pondate.png 1800w" class="astro-3rjstelj" sizes="min(880px, 100vw)" alt="ぽんだて (1/4)" loading="lazy" decoding="async" width="16" height="10">
+</figure>
+<figure class="pm-slide" data-pm-slide>
+<img src="https://img.anozon.me/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/gallery/pondate/1-shopping.png" srcset="https://img.anozon.me/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/gallery/pondate/1-shopping.png 960w, https://img.anozon.me/cdn-cgi/image/width=1800,fit=scale-down,format=auto,quality=80/gallery/pondate/1-shopping.png 1800w" class="astro-3rjstelj" sizes="min(880px, 100vw)" alt="ぽんだて (2/4)" loading="lazy" decoding="async" width="16" height="10">
+</figure>
+<figure class="pm-slide" data-pm-slide>
+<img src="https://img.anozon.me/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/gallery/pondate/2-menu.png" srcset="https://img.anozon.me/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/gallery/pondate/2-menu.png 960w, https://img.anozon.me/cdn-cgi/image/width=1800,fit=scale-down,format=auto,quality=80/gallery/pondate/2-menu.png 1800w" class="astro-3rjstelj" sizes="min(880px, 100vw)" alt="ぽんだて (3/4)" loading="lazy" decoding="async" width="16" height="10">
+</figure>
+<figure class="pm-slide" data-pm-slide>
+<img src="https://img.anozon.me/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/gallery/pondate/3-list.png" srcset="https://img.anozon.me/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/gallery/pondate/3-list.png 960w, https://img.anozon.me/cdn-cgi/image/width=1800,fit=scale-down,format=auto,quality=80/gallery/pondate/3-list.png 1800w" class="astro-3rjstelj" sizes="min(880px, 100vw)" alt="ぽんだて (4/4)" loading="lazy" decoding="async" width="16" height="10">
+</figure>
+</div>
+<button type="button" class="pm-nav pm-prev" data-pm-prev aria-label="前の画像">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="m15 18-6-6 6-6">
+</path>
+</svg>
+</button>
+<button type="button" class="pm-nav pm-next" data-pm-next aria-label="次の画像">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="m9 18 6-6-6-6">
+</path>
+</svg>
+</button>
+<span class="pm-count" data-pm-count aria-live="polite">1 / 4</span>
+</div>
+<div class="pm-thumbs" aria-label="画像の選択">
+<button type="button" class="pm-thumb" data-pm-thumb="0" aria-label="1 枚目を表示" aria-current="true">
+<img src="/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/static/pondate.png" srcset="/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/static/pondate.png 480w" class="astro-3rjstelj" sizes="80px" alt="" loading="lazy" decoding="async">
+</button>
+<button type="button" class="pm-thumb" data-pm-thumb="1" aria-label="2 枚目を表示" aria-current="false">
+<img src="https://img.anozon.me/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/gallery/pondate/1-shopping.png" srcset="https://img.anozon.me/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/gallery/pondate/1-shopping.png 480w" class="astro-3rjstelj" sizes="80px" alt="" loading="lazy" decoding="async">
+</button>
+<button type="button" class="pm-thumb" data-pm-thumb="2" aria-label="3 枚目を表示" aria-current="false">
+<img src="https://img.anozon.me/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/gallery/pondate/2-menu.png" srcset="https://img.anozon.me/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/gallery/pondate/2-menu.png 480w" class="astro-3rjstelj" sizes="80px" alt="" loading="lazy" decoding="async">
+</button>
+<button type="button" class="pm-thumb" data-pm-thumb="3" aria-label="4 枚目を表示" aria-current="false">
+<img src="https://img.anozon.me/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/gallery/pondate/3-list.png" srcset="https://img.anozon.me/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/gallery/pondate/3-list.png 480w" class="astro-3rjstelj" sizes="80px" alt="" loading="lazy" decoding="async">
+</button>
+</div>
+<div class="pm-body">
+<h3 id="pm-pondate-title">ぽんだて</h3>
+<p class="pm-desc">献立と食材購入リスト生成アプリ</p>
+<div class="pm-detail">
+<p>曜日ごとの献立表を作り、マスをタップしてカタログから料理を入れ替える。</p>
+<p>買う日と料理を選ぶと、人数分の食材を売り場ごとの買い物リストにまとめる。</p>
+<p>データは端末内に保存し、買い物リストやレシピ生成用プロンプトをテキストでコピーできる。</p>
+</div>
+<ul class="pm-tags">
+<li>React</li>
+<li>PWA</li>
+<li>Cloudflare</li>
+</ul>
+<div class="pm-links">
+<a href="https://pondate.anozon.me/" target="_blank" rel="noopener noreferrer" class="pm-link is-primary"> Web で開く <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 17 17 7M8 7h9v9">
+</path>
+</svg>
+</a>
+</div>
+</div>
+<button type="button" class="pm-close" data-pm-close aria-label="閉じる">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+<path d="M18 6 6 18M6 6l12 12">
+</path>
+</svg>
+</button>
+</div>
+</dialog>
+</div>
 <div class="card-wrapper" data-size="M" data-kind="app" data-pm-target="pm-fupf" data-ooparts="true">
 <a href="https://elzup.github.io/fupf/" target="_blank" rel="noopener noreferrer" class="card-link" aria-haspopup="dialog">
 <article class="card">
@@ -747,6 +1005,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-fupf-title">fupf glyph</h3>
 <p class="pm-desc">256 通りのパターン図形を可視化するグリフビューア</p>
+<div class="pm-detail">
+<p>\`4↑4 = 4^4 = 256\` 通りのパターン図形をモードごとに並べて見るプレビュー。</p>
+<p>ボーダー・タイル・ダイス・あみだなど複数モードを持ち、Clock demo では時分秒を図形で表す。</p>
+<p>SVG 生成部は依存ゼロの npm パッケージ \`fupf-glyph\` として公開している。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>TypeScript</li>
@@ -811,6 +1074,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-hash-mania-title">Hash Mania</h3>
 <p class="pm-desc">ハッシュを score 形式で学び体系的に理解する PWA</p>
+<div class="pm-detail">
+<p>ハッシュをクイズのスコア形式で学び、知識を体系立てて積み上げる PWA。</p>
+<p>学習・規格表・カオスの 3 画面で、8 カテゴリ全 80 問と主要ハッシュ規格の比較表を持つ。</p>
+<p>フレームワークなしの素の ES Modules で書き、日本語と英語に対応する。</p>
+</div>
 <ul class="pm-tags">
 <li>PWA</li>
 <li>JavaScript</li>
@@ -865,6 +1133,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-bayalhost-title">bayalhost</h3>
 <p class="pm-desc">dev と本番の間で静的ビルドをホストするプレビューサーバー</p>
+<div class="pm-detail">
+<p>ローカルの dev server と本番の間で、静的ビルドを置いて確認するためのプレビューホスト。</p>
+<p>複数プロジェクトの \`dist\` をホスト PC から \`&lt;project&gt;.bayalhost\` のサブドメインで配信する。</p>
+<p>\`admin.bayalhost\` の管理 UI からプロジェクト登録・スキャン・デプロイを行う。</p>
+</div>
 <ul class="pm-tags">
 <li>Node.js</li>
 <li>Caddy</li>
@@ -913,6 +1186,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-dabod-title">ddaabb</h3>
 <p class="pm-desc">Dock 脇に収まる極小デスクトップウィジェット</p>
+<div class="pm-detail">
+<p>Dock の右の空きスペースに収まる、極小のデスクトップウィジェット。</p>
+<p>16×4 のグリッドの各セルに PR 数・コミット数・通信量・時刻などを fupf グリフで表示する。</p>
+<p>Tauri 製で、クリックで詳細ウインドウ、ダブルクリックで配色と乱数を振り直す。</p>
+</div>
 <ul class="pm-tags">
 <li>Tauri</li>
 <li>React</li>
@@ -978,6 +1256,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-quota-title">quota</h3>
 <p class="pm-desc">廃棄前の余剰クォータを創作に焚いて貯めるバーナー</p>
+<div class="pm-detail">
+<p>リセット直前で捨てられる Claude / Codex のクォータを検知し、余りを創作物の生成に回す。</p>
+<p>リセットまでの残り時間と残量から焚くかを判定し、常に 5% は残す。</p>
+<p>生成物はローカルのライブラリに貯め、スケジュールを HTML で可視化する。</p>
+</div>
 <ul class="pm-tags">
 <li>TypeScript</li>
 <li>Node.js</li>
@@ -1034,6 +1317,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-marubatsu-title">marubatsu</h3>
 <p class="pm-desc">WebSocket でルーム対戦するリアルタイム◯×ゲーム</p>
+<div class="pm-detail">
+<p>URL の \`?room=xxx\` でルームを分けて 2 人で遊ぶ、リアルタイムの連打マルバツ。</p>
+<p>ターン制ではなく同時に始まり、空きマスを連打して綱引きゲージを振り切った側がマスを取る。</p>
+<p>WebSocket サーバと React のフロントで作り、Cloudflare にデプロイしている。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>WebSocket</li>
@@ -1127,6 +1415,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-math-kb-title">math-kb</h3>
 <p class="pm-desc">数学トピックをインタラクティブに可視化する知識ベース</p>
+<div class="pm-detail">
+<p>数学のトピックを 1 ページずつインタラクティブな図で確かめる知識ベース。</p>
+<p>ドラゴン曲線・ゴルトンボード・カオスゲーム・クラドニ図形・グレイコードなどを収録する。</p>
+<p>Next.js で作り、各トピックの計算はテストで検証している。</p>
+</div>
 <ul class="pm-tags">
 <li>Next.js</li>
 <li>TypeScript</li>
@@ -1186,6 +1479,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-hakugin-font-title">hakugin-font</h3>
 <p class="pm-desc">白銀比を字の構成に使うプロシージャル等幅フォント</p>
+<div class="pm-detail">
+<p>白銀比 (1:√2) を字の構成に使う、プロシージャル生成の等幅フォント。</p>
+<p>x-height を cap の 1/√2 にし、ボウルの分割やクロスバーの位置も √2 から決める。</p>
+<p>ブラウザで比率を変えるとグリフが即座に再生成されるプレビューツール付き。</p>
+</div>
 <ul class="pm-tags">
 <li>TypeScript</li>
 <li>Font</li>
@@ -1249,6 +1547,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-cistercian-title">Cistercian SVG API</h3>
 <p class="pm-desc">0-9999 をシトー会数字の SVG で返す API</p>
+<div class="pm-detail">
+<p>\`0..9999\` の整数を受け取り、シトー修道士数字の SVG を返す API。</p>
+<p>\`GET /1987\` の形で呼び、\`color\`・\`stroke\`・\`size\` で線色・線幅・大きさを指定できる。</p>
+<p>同じ glyph コアから、値をコードポイントに割り当てたフォントも生成できる。</p>
+</div>
 <ul class="pm-tags">
 <li>JavaScript</li>
 <li>SVG</li>
@@ -1318,6 +1621,10 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-diffdesk-title">DiffDesk</h3>
 <p class="pm-desc">テキストを並べて差分を確認する比較ツール</p>
+<div class="pm-detail">
+<p>2 つのテキストを左右に並べて入力し、差分を表示する比較ツール。</p>
+<p>Vite と React で作ったブラウザ上で完結するツール。</p>
+</div>
 <ul class="pm-tags">
 <li>TypeScript</li>
 <li>React</li>
@@ -1347,7 +1654,7 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="card-wrapper" data-size="M" data-kind="app" data-pm-target="pm-seufinder">
 <a href="https://github.com/elzup/seufinder" target="_blank" rel="noopener noreferrer" class="card-link" aria-haspopup="dialog">
 <article class="card">
-<div class="media fit-cover">
+<div class="media fit-contain">
 <img src="/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/static/seufinder.png" srcset="/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/static/seufinder.png 480w, /cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/static/seufinder.png 960w" class="astro-macrhtcw" sizes="(max-width: 600px) 50vw, 320px" alt="seufinder" width="16" height="10" loading="lazy" decoding="async">
 </div>
 <div class="info">
@@ -1376,6 +1683,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-seufinder-title">seufinder</h3>
 <p class="pm-desc">メモリのビット反転 (Single Event Upset) を検出・記録する Rust ツール</p>
+<div class="pm-detail">
+<p>メモリのビット反転 (Single Event Upset) を検出して記録する Rust 製ツール。</p>
+<p>大きなメモリを確保して決まったパターンを書き込み、一定間隔で読み直して反転を探す。</p>
+<p>検出結果を CSV に残し、ASCII のグリッドで可視化する。</p>
+</div>
 <ul class="pm-tags">
 <li>Rust</li>
 <li>CLI</li>
@@ -1439,6 +1751,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-jigtor-title">jigtor</h3>
 <p class="pm-desc">config.json をスキーマ駆動フォームで安全に編集するローカル完結エディタ</p>
+<div class="pm-detail">
+<p>\`config.json\` をスキーマから生成したフォームで編集する、ローカル完結のエディタ。</p>
+<p>\`schema.json\` があれば読み込み、無ければ config から推定し、ajv で入力中に検証する。</p>
+<p>バックエンドを持たず、web 版とオフラインのデスクトップ版を用意している。</p>
+</div>
 <ul class="pm-tags">
 <li>TypeScript</li>
 <li>JSON Schema</li>
@@ -1531,6 +1848,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-scope-timer-title">Scope Timer</h3>
 <p class="pm-desc">ストリーミングデバッグ用タイマー</p>
+<div class="pm-detail">
+<p>画面とその配信映像を一緒に撮影し、配信の遅延を読み取るためのタイマー。</p>
+<p>1 フレームごとに 1 マスだけ変わる 12 bit のグレイコード列を表示し、遅延をフレーム単位で読める。</p>
+<p>表示環境のリフレッシュレートも rAF の間隔から推定する。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>TypeScript</li>
@@ -1589,6 +1911,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-clipsh-title">Clipsh</h3>
 <p class="pm-desc">クリップボードエディタ</p>
+<div class="pm-detail">
+<p>クリップボードのテキストをクエリで素早く変換するツール。</p>
+<p>\`$\` や \`$lines\` などの変数と \`lineNum\` などの関数でテキストを加工する。</p>
+<p>PWA としてインストールできる。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 </ul>
@@ -1635,6 +1962,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-daily-report-ai-title">Daily Report</h3>
 <p class="pm-desc">AI 日報ダッシュボード</p>
+<div class="pm-detail">
+<p>\`.ghq\` 配下のリポジトリ活動を毎日収集し、AI で分析した日報を生成して蓄積する仕組み。</p>
+<p>収集・Claude Code CLI での分析・git push の 3 段のパイプラインを launchd で 0 時に回す。</p>
+<p>生成した JSON の日報は viewer.html で閲覧する。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>TypeScript</li>
@@ -1721,6 +2053,10 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-spanbox-title">SpanBox</h3>
 <p class="pm-desc">グリッド上のブロック配置エディタ</p>
+<div class="pm-detail">
+<p>方眼の上に矩形ブロックを置き、移動・伸縮・色ラベルを編集するエディタ。</p>
+<p>行数と列数を調整でき、作業のスナップショット履歴から復元やブックマークができる。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>TypeScript</li>
@@ -1778,6 +2114,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-progress-timer-title">進行タイマー</h3>
 <p class="pm-desc">タイムライン付き進行タイマー</p>
+<div class="pm-detail">
+<p>予定のステップをタイムラインに並べ、進行に合わせて追う進行タイマー。</p>
+<p>配分・絶対終了・累積終了の 3 表記が同期し、予定とは別に実績の進行も表示する。</p>
+<p>計画は名前付きで保存でき、URL で共有できる。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>TypeScript</li>
@@ -1803,6 +2144,74 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 </section>
 <section class="sec">
 <div class="grid grid-S">
+<div class="card-wrapper" data-size="S" data-kind="app" data-pm-target="pm-colorole">
+<a href="https://elzup.github.io/colorole/?theme=blueprint&group=week&day=mon&tint=1&strategy=tone-split&target=shadcn" target="_blank" rel="noopener noreferrer" class="card-link" aria-haspopup="dialog">
+<article class="card">
+<div class="media fit-contain">
+<img src="/static/colorole.svg" class="astro-macrhtcw" sizes="(max-width: 600px) 50vw, 320px" alt="colorole" width="16" height="10" loading="lazy" decoding="async">
+</div>
+<div class="info">
+<h4>colorole</h4>
+<p>配色トークンのカラースキーマと CSS / エディタテーマの生成器</p>
+</div>
+</article>
+</a>
+<div class="link-icons">
+<a href="https://elzup.github.io/colorole/?theme=blueprint&group=week&day=mon&tint=1&strategy=tone-split&target=shadcn" target="_blank" rel="noopener noreferrer" class="ext-link" title="Web" aria-label="colorole website">
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="10">
+</circle>
+<line x1="2" y1="12" x2="22" y2="12">
+</line>
+<path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+</path>
+</svg>
+</a>
+<a href="https://github.com/elzup/colorole" target="_blank" rel="noopener noreferrer" class="ext-link" title="GitHub" aria-label="colorole on GitHub">
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+<path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z">
+</path>
+</svg>
+</a>
+</div>
+<dialog class="pm" id="pm-colorole" aria-labelledby="pm-colorole-title">
+<div class="pm-panel">
+<div class="pm-stage">
+<div class="pm-track" data-pm-track tabindex="-1">
+<figure class="pm-slide" data-pm-slide>
+<img src="/static/colorole.svg" class="astro-3rjstelj" sizes="min(880px, 100vw)" alt="colorole (1/1)" loading="lazy" decoding="async" width="16" height="10">
+</figure>
+</div>
+</div>
+<div class="pm-body">
+<h3 id="pm-colorole-title">colorole</h3>
+<p class="pm-desc">配色トークンのカラースキーマと CSS / エディタテーマの生成器</p>
+<ul class="pm-tags">
+<li>TypeScript</li>
+<li>CSS</li>
+</ul>
+<div class="pm-links">
+<a href="https://elzup.github.io/colorole/?theme=blueprint&group=week&day=mon&tint=1&strategy=tone-split&target=shadcn" target="_blank" rel="noopener noreferrer" class="pm-link is-primary"> Web で開く <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 17 17 7M8 7h9v9">
+</path>
+</svg>
+</a>
+<a href="https://github.com/elzup/colorole" target="_blank" rel="noopener noreferrer" class="pm-link"> GitHub <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 17 17 7M8 7h9v9">
+</path>
+</svg>
+</a>
+</div>
+</div>
+<button type="button" class="pm-close" data-pm-close aria-label="閉じる">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+<path d="M18 6 6 18M6 6l12 12">
+</path>
+</svg>
+</button>
+</div>
+</dialog>
+</div>
 <div class="card-wrapper" data-size="S" data-kind="app" data-pm-target="pm-henteko-bar" data-ooparts="true">
 <a href="https://elzup.github.io/henteko-bar/" target="_blank" rel="noopener noreferrer" class="card-link" aria-haspopup="dialog">
 <article class="card">
@@ -1845,6 +2254,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-henteko-bar-title">henteko-bar</h3>
 <p class="pm-desc">React 用の変な SVG ローディングバー集</p>
+<div class="pm-detail">
+<p>React 用の、素直に進まない SVG ローディングバー集。</p>
+<p>100% に届かない \`zeno\`、尺取り虫の \`worm\`、実進捗の周りで寄せては返す \`tide\` の 3 モードを持つ。</p>
+<p>ペアノ曲線に沿って埋まる・ボールが整列していく正方形版の \`HentekoSquare\` も含む。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>SVG</li>
@@ -1913,6 +2327,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-immortaclock-title">ImmortaClock</h3>
 <p class="pm-desc">依存ゼロで長寿命を狙う単一 HTML の web 時計</p>
+<div class="pm-detail">
+<p>依存を最小にし、長く動き続けることを狙った単一 HTML の web 時計。</p>
+<p>ビルドも CDN も使わず \`file://\` でも動き、依存する層ごとの残り寿命を自己診断して表示する。</p>
+<p>同じファイルを独立した 4 つのホスティングに置き、寿命を最長のミラーに委ねている。</p>
+</div>
 <ul class="pm-tags">
 <li>HTML</li>
 <li>JavaScript</li>
@@ -1981,6 +2400,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-x-clock-title">x-clock</h3>
 <p class="pm-desc">60進数5桁で時刻を表すデジタル時計 Web Component</p>
+<div class="pm-detail">
+<p>月・日・時・分・秒をそれぞれ 60 進数 1 文字で表す、5 文字のデジタル時計。</p>
+<p>\`0-9A-Za-x\` の 60 文字を使い、読みやすいよう 5 刻みの位置を強調する。</p>
+<p>依存もビルドもない、Shadow DOM のネイティブ Web Component。</p>
+</div>
 <ul class="pm-tags">
 <li>Web Component</li>
 <li>JavaScript</li>
@@ -2049,6 +2473,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-kyoupro-lib-title">kyoupro-lib</h3>
 <p class="pm-desc">競プロ用 Kotlin スニペット集と 4 言語の印刷用早見表</p>
+<div class="pm-detail">
+<p>競技プログラミング用の Kotlin スニペット集と、大会当日に印刷する早見表。</p>
+<p>早見表は 1 つの正本データから Kotlin / Python / Java / C++ の HTML を生成する。</p>
+<p>コンテスト中は AI コーディング禁止のため、スニペットを手で参照・移植して使う。</p>
+</div>
 <ul class="pm-tags">
 <li>Kotlin</li>
 <li>競技プログラミング</li>
@@ -2111,6 +2540,10 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-nigate-typer-title">苦手タイパー</h3>
 <p class="pm-desc">簡易単語タイピングツール</p>
+<div class="pm-detail">
+<p>タイピングで苦手な単語を登録して繰り返し練習するツール。</p>
+<p>練習リストは改行区切りで入力して保存され、スコアは付けない。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 </ul>
@@ -2163,6 +2596,10 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-desktopstickers-title">DesktopStickers</h3>
 <p class="pm-desc">好きな技術ロゴを並べたデスクトップ壁紙</p>
+<div class="pm-detail">
+<p>好きな技術のロゴをステッカーのように並べたデスクトップ壁紙。</p>
+<p>エディタ・OS・サービスなどのロゴを集め、白版と黒版を作っている。</p>
+</div>
 <ul class="pm-tags">
 <li>JavaScript</li>
 </ul>
@@ -2219,6 +2656,10 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-weekday-calc-title">曜日計算</h3>
 <p class="pm-desc">曜日計算アルゴリズムのステップ可視化</p>
+<div class="pm-detail">
+<p>日付から曜日を求める計算を、ステップごとに図で追えるようにした可視化ツール。</p>
+<p>年コード・月コード (閏年補正込み)・日を合計して mod 7 を取る流れをノードで示す。</p>
+</div>
 <ul class="pm-tags">
 <li>TypeScript</li>
 <li>React</li>
@@ -2276,6 +2717,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-googol-title">Googol</h3>
 <p class="pm-desc">10^100 歯車装置 3D ビジュアライザー</p>
+<div class="pm-detail">
+<p>10^100 (グーゴル) 回転を表す、100 個の歯車が連なる装置の 3D ビジュアライザー。</p>
+<p>1 つの歯車が 10 回転すると次が 1 回転し、最初を 10^100 回まわすと最後が 1 回転する。</p>
+<p>回転位置は BigInt で計算し、ドラッグで視点を回せる。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>TypeScript</li>
@@ -2335,6 +2781,10 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-lissajous-title">リサージュ曲線</h3>
 <p class="pm-desc">リサージュ曲線グリッド可視化</p>
+<div class="pm-detail">
+<p>周波数の組み合わせごとのリサージュ曲線をグリッドに並べる可視化ツール。</p>
+<p>波形は sine・triangle・square・sawtooth から選べ、セルの大きさは幅に合わせて調整する。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>TypeScript</li>
@@ -2392,6 +2842,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-mushikui-search-title">虫食い検索</h3>
 <p class="pm-desc">ワイルドカード単語検索</p>
+<div class="pm-detail">
+<p>一部の文字を伏せたパターンで日本語の単語を探すワイルドカード検索。</p>
+<p>\`?\` は 1 文字、\`*\` は 0 文字以上に一致し、表記に加えて読みでも検索できる。</p>
+<p>辞書は jlpt-word-list を元にしたローカルデータを使う。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>TypeScript</li>
@@ -2449,6 +2904,10 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-infinite-chocolate-title">無限チョコレートパズル</h3>
 <p class="pm-desc">無限チョコレートの錯視パズル</p>
+<div class="pm-detail">
+<p>並べ替えるだけで欠片が 1 つ増えて見える、無限チョコレートの錯視パズル (Curry のパラドックス)。</p>
+<p>同じ 4 ピースを 8×8 = 64 マスの正方形と 13×5 = 65 マスの長方形の間でドラッグして確かめる。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>TypeScript</li>
@@ -2506,6 +2965,10 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-strobe-title">ストロボ効果</h3>
 <p class="pm-desc">ストロボ点滅効果ビジュアライザー</p>
+<div class="pm-detail">
+<p>回転するホイールをストロボで照らし、止まって見えたり逆回りに見えたりする現象を体験する。</p>
+<p>回転数が点滅周波数の整数倍に一致すると静止して見え、見かけの周波数を表示する。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>TypeScript</li>
@@ -2563,6 +3026,10 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-rgb-combo-title">RGB 全組み合わせ</h3>
 <p class="pm-desc">RGB 全色組み合わせ可視化</p>
+<div class="pm-detail">
+<p>R / G / B の各段階値の全組み合わせを並べて可視化するツール。</p>
+<p>チャンネルごとに分割数を調整でき、点滅による時間混色とタイルによる空間混色を比べられる。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>TypeScript</li>
@@ -2620,6 +3087,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-domino-3d-title">ドミノ倒し</h3>
 <p class="pm-desc">3D ドミノ倒しシミュレーション</p>
+<div class="pm-detail">
+<p>3D 空間でドミノを並べて倒す物理シミュレーション。</p>
+<p>直線・円・螺旋・ジグザグなどの配置パターンと、枚数・成長率・間隔を変えられる。</p>
+<p>React Three Fiber と Rapier の物理演算で動く。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>TypeScript</li>
@@ -2678,6 +3150,10 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-upset-viewer-title">Venn, Upset viewer</h3>
 <p class="pm-desc">集合の Venn・UpSet 図ビューア</p>
+<div class="pm-detail">
+<p>テキストで書いた集合データを、Venn 図と UpSet プロットで表示するビューア。</p>
+<p>\`set A 赤\` と \`A,B : x, y\` の形式で集合と要素を入力する。</p>
+</div>
 <ul class="pm-tags">
 <li>React</li>
 <li>TypeScript</li>
@@ -2709,7 +3185,7 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <section class="sec">
 <div class="grid grid-M">
 <div class="card-wrapper" data-size="M" data-kind="package" data-pm-target="pm-particle-life-bg">
-<a href="https://elzup.github.io/particle-life-bg/" target="_blank" rel="noopener noreferrer" class="card-link" aria-haspopup="dialog">
+<a href="https://www.npmjs.com/package/particle-life-bg" target="_blank" rel="noopener noreferrer" class="card-link" aria-haspopup="dialog">
 <article class="card">
 <div class="media pkg-media-img">
 <div class="pkg-bar pkg-bar-img">
@@ -2731,16 +3207,6 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <a href="https://www.npmjs.com/package/particle-life-bg" target="_blank" rel="noopener noreferrer" class="ext-link" title="npm" aria-label="particle-life-bg on npm">
 <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
 <path d="M0 7.334v8h6.666v1.332H12v-1.332h12v-8H0zm6.666 6.664H5.334v-4H3.999v4H1.335V8.667h5.331v5.331zm4 0v1.336H8.001V8.667h5.334v5.332h-2.669v-.001zm12.001 0h-1.33v-4h-1.336v4h-1.335v-4h-1.33v4h-2.671V8.667h8.002v5.331zM10.665 10H12v2.667h-1.335V10z">
-</path>
-</svg>
-</a>
-<a href="https://elzup.github.io/particle-life-bg/" target="_blank" rel="noopener noreferrer" class="ext-link" title="Web" aria-label="particle-life-bg website">
-<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-<circle cx="12" cy="12" r="10">
-</circle>
-<line x1="2" y1="12" x2="22" y2="12">
-</line>
-<path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
 </path>
 </svg>
 </a>
@@ -2799,6 +3265,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-particle-life-bg-title">particle-life-bg</h3>
 <p class="pm-desc">Particle Life の非対称な引力で動く canvas 背景 (Web Component / React)</p>
+<div class="pm-detail">
+<p>粒子の種類ごとの非対称な引力・斥力で動く Particle Life を canvas 背景として描く。</p>
+<p>引力行列から細胞や鎖、追いかけ合いが自然に生まれ、\`shuffle()\` で行列を作り直せる。</p>
+<p>依存ゼロのコアに Web Component と React コンポーネントを添え、Playground で設定を試せる。</p>
+</div>
 <code class="pm-cmd">
 <span class="pm-prompt">$</span> npm i particle-life-bg</code>
 <ul class="pm-tags">
@@ -2807,11 +3278,6 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <li>npm</li>
 </ul>
 <div class="pm-links">
-<a href="https://elzup.github.io/particle-life-bg/" target="_blank" rel="noopener noreferrer" class="pm-link is-primary"> Web で開く <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-<path d="M7 17 17 7M8 7h9v9">
-</path>
-</svg>
-</a>
 <a href="https://www.npmjs.com/package/particle-life-bg" target="_blank" rel="noopener noreferrer" class="pm-link"> npm <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
 <path d="M7 17 17 7M8 7h9v9">
 </path>
@@ -2836,15 +3302,32 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="card-wrapper" data-size="M" data-kind="package" data-pm-target="pm-gamod">
 <a href="https://elzup.github.io/gamod/" target="_blank" rel="noopener noreferrer" class="card-link" aria-haspopup="dialog">
 <article class="card">
-<div class="media pkg-media-img">
-<div class="pkg-bar pkg-bar-img">
+<div class="media pkg-media pkg-media-io">
+<div class="pkg-bar">
 <span class="pkg-badge">npm</span>
+<span class="pkg-dots">
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+</span>
+</div>
+<pre class="io is-card">
+<code>
+<span class="io-line">
+<span class="io-call">bestMove({ heaps: [3, 4, 5] })</span>
+</span>
+<span class="io-line">
+<span class="io-arrow">→</span>
+<span class="io-result">{ heap: 0, take: 2 }</span>
+<span class="io-note"> // nim</span>
+</span>
+</code>
+</pre>
 <code class="pkg-cmd">
 <span class="pkg-prompt">$</span> npm i @gamod/tic-tac-toe</code>
-</div>
-<div class="pkg-frame">
-<img src="/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/static/gamod.png" srcset="/cdn-cgi/image/width=480,fit=scale-down,format=auto,quality=80/static/gamod.png 480w, /cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=80/static/gamod.png 960w" class="astro-macrhtcw" sizes="(max-width: 600px) 50vw, 320px" alt="gamod" loading="lazy" decoding="async">
-</div>
 </div>
 <div class="info">
 <h4>gamod</h4>
@@ -2888,6 +3371,37 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-gamod-title">gamod</h3>
 <p class="pm-desc">完全解析できる小さいゲームの最善手を返すパッケージ群</p>
+<div class="pm-detail">
+<p>ゲームの局面を渡すと最善手を返す、ゲームごとの小さな npm パッケージ群のモノレポ。</p>
+<p>三目並べ・ニム・ブラックジャックを収録し、出荷物は探索を持たず攻略法か事前生成の表を引く。</p>
+<p>正しさはテスト専用の完全読みと全局面で突き合わせて保証する。</p>
+</div>
+<div class="pm-examples">
+<pre class="io is-modal">
+<code>
+<span class="io-line">
+<span class="io-call">bestMove({ heaps: [3, 4, 5] })</span>
+</span>
+<span class="io-line">
+<span class="io-arrow">→</span>
+<span class="io-result">{ heap: 0, take: 2 }</span>
+<span class="io-note"> // nim</span>
+</span>
+</code>
+</pre>
+<pre class="io is-modal">
+<code>
+<span class="io-line">
+<span class="io-call">bestMove({ heaps: [1, 5, 1], rule: &#39;misere&#39; })</span>
+</span>
+<span class="io-line">
+<span class="io-arrow">→</span>
+<span class="io-result">{ heap: 1, take: 4 }</span>
+<span class="io-note"> // nim 逆形 (最後に取ると負け)</span>
+</span>
+</code>
+</pre>
+</div>
 <code class="pm-cmd">
 <span class="pm-prompt">$</span> npm i @gamod/tic-tac-toe</code>
 <ul class="pm-tags">
@@ -2966,6 +3480,24 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-interval-scheduling-title">interval-scheduling</h3>
 <p class="pm-desc">区間スケジューリング最適化アルゴリズム集 (貪欲法ベース)</p>
+<div class="pm-detail">
+<p>重なり合う区間を、重ならない最少の列に詰める区間スケジューリングのライブラリ。</p>
+<p>ガントチャートの行割り当てに使え、貪欲法・最適化・バランスの戦略を選べる。</p>
+<p>計算量は O(n log n) で、TypeScript の型付き。</p>
+</div>
+<div class="pm-examples">
+<pre class="io is-modal">
+<code>
+<span class="io-line">
+<span class="io-call">scheduling([{ id: &#39;a&#39;, start: 1, end: 10 }, { id: &#39;b&#39;, start: 5, end: 15 }, { id: &#39;c&#39;, start: 10, end: 20 }])</span>
+</span>
+<span class="io-line">
+<span class="io-arrow">→</span>
+<span class="io-result">[[&#39;a&#39;, &#39;c&#39;], [&#39;b&#39;]]</span>
+</span>
+</code>
+</pre>
+</div>
 <code class="pm-cmd">
 <span class="pm-prompt">$</span> npm i interval-scheduling</code>
 <ul class="pm-tags">
@@ -3039,6 +3571,35 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-rangeize-title">rangeize</h3>
 <p class="pm-desc">連続した数値の配列を範囲表現に変換するユーティリティ</p>
+<div class="pm-detail">
+<p>連続する数値の並びを \`{ start, end }\` の範囲表現にまとめるユーティリティ。</p>
+<p>隣接とみなす規則を関数で差し替えられ、入力の順序はそのまま保つ。</p>
+<p>1 回の走査で畳み込むため O(n) で動く。</p>
+</div>
+<div class="pm-examples">
+<pre class="io is-modal">
+<code>
+<span class="io-line">
+<span class="io-call">rangeize([2, 3, 4, 7, 8])</span>
+</span>
+<span class="io-line">
+<span class="io-arrow">→</span>
+<span class="io-result">[{ start: 2, end: 4 }, { start: 7, end: 8 }]</span>
+</span>
+</code>
+</pre>
+<pre class="io is-modal">
+<code>
+<span class="io-line">
+<span class="io-call">rangeize([1, 2, 4, 10, 12], (l, r) =&gt; r - l &lt;= 2)</span>
+</span>
+<span class="io-line">
+<span class="io-arrow">→</span>
+<span class="io-result">[{ start: 1, end: 4 }, { start: 10, end: 12 }]</span>
+</span>
+</code>
+</pre>
+</div>
 <code class="pm-cmd">
 <span class="pm-prompt">$</span> npm i rangeize</code>
 <ul class="pm-tags">
@@ -3112,6 +3673,35 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-zoomscape-title">zoomscape</h3>
 <p class="pm-desc">ズーム倍率と表示幅に応じてスケール定規の単位表示を選ぶユーティリティ</p>
+<div class="pm-detail">
+<p>ズーム倍率と表示幅から、定規の目盛りのどの階層を表示し続けるかを決めるユーティリティ。</p>
+<p>\`outscape\` が各階層について 1 目盛りが最小ピクセル幅を超えるかを判定し \`visibles\` を返す。</p>
+<p>ルーラー・グリッド・タイムラインの詳細度制御に使う依存ゼロのヘルパー。</p>
+</div>
+<div class="pm-examples">
+<pre class="io is-modal">
+<code>
+<span class="io-line">
+<span class="io-call">outscape([1, 5, 10, 30, 60], 480, 500, 10)</span>
+</span>
+<span class="io-line">
+<span class="io-arrow">→</span>
+<span class="io-result">{ visibles: [false, false, true, true, true] }</span>
+</span>
+</code>
+</pre>
+<pre class="io is-modal">
+<code>
+<span class="io-line">
+<span class="io-call">outscape([1, 5, 10, 30, 60], 480, 2000, 10)</span>
+</span>
+<span class="io-line">
+<span class="io-arrow">→</span>
+<span class="io-result">{ visibles: [false, true, true, true, true] }</span>
+</span>
+</code>
+</pre>
+</div>
 <code class="pm-cmd">
 <span class="pm-prompt">$</span> npm i zoomscape</code>
 <ul class="pm-tags">
@@ -3185,6 +3775,11 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-unicode-palette-title">unicode-palette</h3>
 <p class="pm-desc">Unicode ブロックを一覧化しパレット画像を生成する CLI</p>
+<div class="pm-detail">
+<p>Unicode の文字をグリッドに並べ、文字マップを SVG / PNG で生成する CLI。</p>
+<p>ブロック名からのランダム抽出やコードポイント範囲の一覧表示ができる。</p>
+<p>生成済みの Unicode ブロックデータを JSON / CSV でも同梱している。</p>
+</div>
 <code class="pm-cmd">
 <span class="pm-prompt">$</span> npm i unicode-palette</code>
 <ul class="pm-tags">
@@ -3220,7 +3815,7 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="card-wrapper" data-size="S" data-kind="package" data-pm-target="pm-tagset-parser">
 <a href="https://www.npmjs.com/package/tagset-parser" target="_blank" rel="noopener noreferrer" class="card-link" aria-haspopup="dialog">
 <article class="card">
-<div class="media pkg-media">
+<div class="media pkg-media pkg-media-io is-compact">
 <div class="pkg-bar">
 <span class="pkg-badge">npm</span>
 <span class="pkg-dots">
@@ -3232,8 +3827,17 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 </i>
 </span>
 </div>
-<code class="pkg-cmd">
-<span class="pkg-prompt">$</span> npm i tagset-parser</code>
+<pre class="io is-card is-compact">
+<code>
+<span class="io-line">
+<span class="io-call">parse(&#39;A, B: x, y&#39;).items</span>
+</span>
+<span class="io-line">
+<span class="io-arrow">→</span>
+<span class="io-result">[{ pattern: &#39;A,B&#39;, bitmask: 3, values: [&#39;x&#39;, &#39;y&#39;] }]</span>
+</span>
+</code>
+</pre>
 </div>
 <div class="info">
 <h4>tagset-parser</h4>
@@ -3272,6 +3876,24 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-tagset-parser-title">tagset-parser</h3>
 <p class="pm-desc">TagSet DSL のパーサ</p>
+<div class="pm-detail">
+<p>集合とその要素を書く TagSet DSL をパースするライブラリ。</p>
+<p>\`set\` 宣言は省略でき、\`A, B: purple\` のようなパターンから集合を自動検出する。</p>
+<p>各 item には所属集合から決まる \`bitmask\` が付く。</p>
+</div>
+<div class="pm-examples">
+<pre class="io is-modal">
+<code>
+<span class="io-line">
+<span class="io-call">parse(&#39;A, B: x, y&#39;).items</span>
+</span>
+<span class="io-line">
+<span class="io-arrow">→</span>
+<span class="io-result">[{ pattern: &#39;A,B&#39;, bitmask: 3, values: [&#39;x&#39;, &#39;y&#39;] }]</span>
+</span>
+</code>
+</pre>
+</div>
 <ul class="pm-tags">
 <li>TypeScript</li>
 <li>npm</li>
@@ -3301,7 +3923,7 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="card-wrapper" data-size="S" data-kind="package" data-pm-target="pm-random-word-wikipedia">
 <a href="https://www.npmjs.com/package/random-word-wikipedia" target="_blank" rel="noopener noreferrer" class="card-link" aria-haspopup="dialog">
 <article class="card">
-<div class="media pkg-media">
+<div class="media pkg-media pkg-media-io is-compact">
 <div class="pkg-bar">
 <span class="pkg-badge">npm</span>
 <span class="pkg-dots">
@@ -3313,8 +3935,18 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 </i>
 </span>
 </div>
-<code class="pkg-cmd">
-<span class="pkg-prompt">$</span> npm i random-word-wikipedia</code>
+<pre class="io is-card is-compact">
+<code>
+<span class="io-line">
+<span class="io-call">await randomWordWikipedia(&#39;ja&#39;, 2)</span>
+</span>
+<span class="io-line">
+<span class="io-arrow">→</span>
+<span class="io-result">[&#39;ジョン・イサーク・ブリケ&#39;, &#39;月は闇夜に隠るが如く&#39;]</span>
+<span class="io-note"> // 毎回ランダム</span>
+</span>
+</code>
+</pre>
 </div>
 <div class="info">
 <h4>random-word-wikipedia</h4>
@@ -3353,6 +3985,25 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-random-word-wikipedia-title">random-word-wikipedia</h3>
 <p class="pm-desc">Wikipedia のランダムページから単語を取得する CLI / module</p>
+<div class="pm-detail">
+<p>Wikipedia のランダムページから記事タイトルを単語として取り出す CLI / module。</p>
+<p>言語コード (\`en\`, \`ja\` など) と件数 (1〜10) を指定でき、\`Promise&lt;string[]&gt;\` を返す。</p>
+<p>実行時依存ゼロで標準の \`fetch\` だけを使い、ESM と CommonJS の両方に対応する。</p>
+</div>
+<div class="pm-examples">
+<pre class="io is-modal">
+<code>
+<span class="io-line">
+<span class="io-call">await randomWordWikipedia(&#39;ja&#39;, 2)</span>
+</span>
+<span class="io-line">
+<span class="io-arrow">→</span>
+<span class="io-result">[&#39;ジョン・イサーク・ブリケ&#39;, &#39;月は闇夜に隠るが如く&#39;]</span>
+<span class="io-note"> // 毎回ランダム</span>
+</span>
+</code>
+</pre>
+</div>
 <ul class="pm-tags">
 <li>CLI</li>
 <li>Node.js</li>
@@ -3382,7 +4033,7 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="card-wrapper" data-size="S" data-kind="package" data-pm-target="pm-elzup-kit">
 <a href="https://www.npmjs.com/package/@elzup/kit" target="_blank" rel="noopener noreferrer" class="card-link" aria-haspopup="dialog">
 <article class="card">
-<div class="media pkg-media">
+<div class="media pkg-media pkg-media-io is-compact">
 <div class="pkg-bar">
 <span class="pkg-badge">npm</span>
 <span class="pkg-dots">
@@ -3394,8 +4045,17 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 </i>
 </span>
 </div>
-<code class="pkg-cmd">
-<span class="pkg-prompt">$</span> npm i @elzup/kit</code>
+<pre class="io is-card is-compact">
+<code>
+<span class="io-line">
+<span class="io-call">windowed([1, 2, 3, 4])</span>
+</span>
+<span class="io-line">
+<span class="io-arrow">→</span>
+<span class="io-result">[[1, 2], [2, 3], [3, 4]]</span>
+</span>
+</code>
+</pre>
 </div>
 <div class="info">
 <h4>@elzup/kit</h4>
@@ -3434,6 +4094,23 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-elzup-kit-title">@elzup/kit</h3>
 <p class="pm-desc">自分用の汎用ユーティリティ詰め合わせ</p>
+<div class="pm-detail">
+<p>自分のプロジェクトで使い回す小さな関数をまとめたユーティリティ集。</p>
+<p>配列を窓で切り出す \`windowed\` など、\`algo\` 配下に関数を個別の import パスで置く。</p>
+</div>
+<div class="pm-examples">
+<pre class="io is-modal">
+<code>
+<span class="io-line">
+<span class="io-call">windowed([1, 2, 3, 4])</span>
+</span>
+<span class="io-line">
+<span class="io-arrow">→</span>
+<span class="io-result">[[1, 2], [2, 3], [3, 4]]</span>
+</span>
+</code>
+</pre>
+</div>
 <ul class="pm-tags">
 <li>TypeScript</li>
 <li>npm</li>
@@ -3463,7 +4140,7 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="card-wrapper" data-size="S" data-kind="vscode-extension" data-pm-target="pm-maai-cursor">
 <a href="https://marketplace.visualstudio.com/items?itemName=anozon.maai-cursor" target="_blank" rel="noopener noreferrer" class="card-link" aria-haspopup="dialog">
 <article class="card">
-<div class="media vscode-media">
+<div class="media vscode-media is-compact">
 <div class="vscode-mark">VS</div>
 <div class="vscode-lines">
 <span>
@@ -3513,6 +4190,10 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-maai-cursor-title">Maai Cursor</h3>
 <p class="pm-desc">カーソルから上下 N 行の位置を可視化する VS Code extension</p>
+<div class="pm-detail">
+<p>カーソルから上下 N 行の位置を強調表示する VS Code 拡張。</p>
+<p>vim の \`{N}j\` / \`{N}k\` での縦移動の目安になり、表示は \`point\` / \`line\` / \`para\` から選べる。</p>
+</div>
 <ul class="pm-tags">
 <li>VS Code</li>
 <li>Extension</li>
@@ -3542,7 +4223,7 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="card-wrapper" data-size="S" data-kind="package" data-pm-target="pm-peeler">
 <a href="https://www.npmjs.com/package/peeler" target="_blank" rel="noopener noreferrer" class="card-link" aria-haspopup="dialog">
 <article class="card">
-<div class="media pkg-media">
+<div class="media pkg-media pkg-media-io is-compact">
 <div class="pkg-bar">
 <span class="pkg-badge">npm</span>
 <span class="pkg-dots">
@@ -3554,8 +4235,18 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 </i>
 </span>
 </div>
-<code class="pkg-cmd">
-<span class="pkg-prompt">$</span> npm i peeler</code>
+<pre class="io is-card is-compact">
+<code>
+<span class="io-line">
+<span class="io-call">peeler(&#39;a(b)c&#39;)</span>
+</span>
+<span class="io-line">
+<span class="io-arrow">→</span>
+<span class="io-result">[text &#39;a&#39;, bracket &#39;(&#39; [text &#39;b&#39;], text &#39;c&#39;]</span>
+<span class="io-note"> // 木構造を要約</span>
+</span>
+</code>
+</pre>
 </div>
 <div class="info">
 <h4>peeler</h4>
@@ -3594,6 +4285,24 @@ exports[`ProductGallery > 一覧全体の構造が変わっていない 1`] = `
 <div class="pm-body">
 <h3 id="pm-peeler-title">peeler</h3>
 <p class="pm-desc">括弧の入れ子構造を木にパースするシンプルなパーサ</p>
+<div class="pm-detail">
+<p>括弧だけを対象に、入れ子構造を木にパースするシンプルなパーサ。</p>
+<p>文字列を text と bracket のノードに分け、各ノードに位置と深さを付けて返す。</p>
+</div>
+<div class="pm-examples">
+<pre class="io is-modal">
+<code>
+<span class="io-line">
+<span class="io-call">peeler(&#39;a(b)c&#39;)</span>
+</span>
+<span class="io-line">
+<span class="io-arrow">→</span>
+<span class="io-result">[text &#39;a&#39;, bracket &#39;(&#39; [text &#39;b&#39;], text &#39;c&#39;]</span>
+<span class="io-note"> // 木構造を要約</span>
+</span>
+</code>
+</pre>
+</div>
 <ul class="pm-tags">
 <li>TypeScript</li>
 <li>npm</li>

@@ -10,6 +10,8 @@ export type Product = {
 	urlLive: boolean
 	githubUrl?: string
 	description: string
+	/** モーダルに出す 3 行程度の詳しい説明 (Notion の Detail。改行で段落を分ける) */
+	detail?: string
 	filename: string
 	iconFilename?: string
 	tags: string[]

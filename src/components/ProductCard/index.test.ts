@@ -225,3 +225,71 @@ describe('ProductCard モーダルの画像なしパッケージ', () => {
 		expect(dialog?.querySelector('[data-pm-copy]')?.getAttribute('data-pm-copy')).toBe('npm i tagset-parser')
 	})
 })
+
+describe('ProductCard package の入出力例', () => {
+	it('入出力例のある package はサムネに README 画像ではなく 1 件目の例を出す', async () => {
+		const el = await render({ kind: 'package', hasImage: true, filename: 'gamod.png', packageName: '@gamod/tic-tac-toe' })
+		const card = el.querySelector('.card')
+
+		expect(card?.querySelector('.pkg-frame')).toBeNull()
+		expect(card?.querySelector('.io-call')?.textContent).toBe('bestMove({ heaps: [3, 4, 5] })')
+		expect(card?.querySelector('.io-result')?.textContent).toBe('{ heap: 0, take: 2 }')
+	})
+
+	it('図を優先する package (rangeize 等) はサムネを README 図のままにし、例はモーダルだけに出す', async () => {
+		const el = await render({ kind: 'package', hasImage: true, filename: 'rangeize.svg', packageName: 'rangeize' })
+
+		expect(el.querySelector('.card .pkg-frame img')).not.toBeNull()
+		expect(el.querySelector('.card .io')).toBeNull()
+		expect(el.querySelectorAll('dialog .pm-examples .io')).toHaveLength(2)
+	})
+
+	it('モーダルの説明欄には全件の例を出す', async () => {
+		const el = await render({ kind: 'package', hasImage: false, packageName: 'rangeize' })
+
+		expect(el.querySelectorAll('dialog .pm-examples .io')).toHaveLength(2)
+	})
+
+	it('例の無い package は従来どおり README 画像を出す', async () => {
+		const el = await render({ kind: 'package', hasImage: true, filename: 'x.png', packageName: 'particle-life-bg' })
+
+		expect(el.querySelector('.card .pkg-frame img')).not.toBeNull()
+		expect(el.querySelector('dialog .pm-examples')).toBeNull()
+	})
+})
+
+describe('ProductModal の詳細説明', () => {
+	it('detail を改行ごとの段落で出す (空行は捨てる)', async () => {
+		const el = await render({ detail: '1 行目\n\n2 行目\n3 行目' })
+
+		expect([...el.querySelectorAll('dialog .pm-detail p')].map((p) => p.textContent)).toEqual([
+			'1 行目',
+			'2 行目',
+			'3 行目',
+		])
+	})
+
+	it('detail が無ければ欄ごと出さない', async () => {
+		const el = await render()
+
+		expect(el.querySelector('dialog .pm-detail')).toBeNull()
+	})
+})
+
+describe('S サイズの package カード', () => {
+	it('入出力例を 2 行の compact 表示にし、npm i の行を出さない', async () => {
+		const el = await render({ kind: 'package', size: 'S', hasImage: false, packageName: 'tagset-parser' })
+		const media = el.querySelector('.card .pkg-media-io')
+
+		expect(media?.classList.contains('is-compact')).toBe(true)
+		expect(media?.querySelectorAll('.io.is-compact .io-line')).toHaveLength(2)
+		expect(media?.querySelector('.pkg-cmd')).toBeNull()
+	})
+
+	it('M サイズは従来どおり npm i の行を出す', async () => {
+		const el = await render({ kind: 'package', size: 'M', hasImage: true, filename: 'gamod.png', packageName: '@gamod/tic-tac-toe' })
+
+		expect(el.querySelector('.card .pkg-media-io.is-compact')).toBeNull()
+		expect(el.querySelector('.card .pkg-media-io .pkg-cmd')?.textContent).toContain('npm i @gamod/tic-tac-toe')
+	})
+})

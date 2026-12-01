@@ -1,0 +1,81 @@
+---
+// パッケージの関数の入出力例。カード (暗い端末の中、小さい字) とモーダル (白地の説明欄) で共有する
+import type { CodeExample } from '../../api/packageExamples'
+export interface Props {
+	example: CodeExample
+	/** card-compact: 呼び出しと結果を 1 行ずつに切り詰める (S サイズカード) */
+	variant?: 'card' | 'card-compact' | 'modal'
+}
+const { example, variant = 'card' } = Astro.props
+---
+
+<pre class:list={['io', variant === 'modal' ? 'is-modal' : 'is-card', variant === 'card-compact' && 'is-compact']}><code><span class="io-line"><span class="io-call">{example.call}</span></span><span class="io-line"><span class="io-arrow">→</span> <span class="io-result">{example.result}</span>{example.note && <span class="io-note"> // {example.note}</span>}</span></code></pre>
+
+<style>
+	.io {
+		margin: 0;
+		font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+		/* .media の line-height: 0 を継ぐと行が潰れる */
+		line-height: 1.5;
+		white-space: pre-wrap;
+		overflow-wrap: anywhere;
+		text-align: left;
+	}
+
+	.io code {
+		font-family: inherit;
+	}
+
+	.io-line {
+		display: block;
+	}
+
+	/* .is-card の -webkit-box (4 行 clamp) より強くして、1 行ずつの省略に切り替える */
+	.is-card.is-compact {
+		display: block;
+		.io-line {
+			white-space: nowrap;
+			overflow: hidden;
+			text-overflow: ellipsis;
+		}
+	}
+
+	.is-card {
+		font-size: 0.62rem;
+		color: #d4d8e0;
+		/* 長い呼び出しは 4 行で切る (カードの高さ 16:10 に収める) */
+		display: -webkit-box;
+		-webkit-box-orient: vertical;
+		-webkit-line-clamp: 4;
+		overflow: hidden;
+		.io-call {
+			color: #fff;
+		}
+		.io-arrow {
+			color: #5ce26a;
+		}
+		.io-result {
+			color: #f5c46b;
+		}
+		.io-note {
+			color: #7d8494;
+		}
+	}
+
+	.is-modal {
+		font-size: 0.82rem;
+		color: #222;
+		background: #f4f5f7;
+		border-radius: 8px;
+		padding: 10px 12px;
+		.io-arrow {
+			color: #1a7f37;
+		}
+		.io-result {
+			color: #9a5b00;
+		}
+		.io-note {
+			color: #6a737d;
+		}
+	}
+</style>

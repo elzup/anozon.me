@@ -3,6 +3,8 @@
 import { MODAL_WIDTHS, responsiveAttrs } from '../../lib/responsiveImage'
 import type { Product } from '../../types'
 import ProductMedia from '../ProductMedia/index.astro'
+import CodeExampleView from '../CodeExample/index.astro'
+import { examplesOf } from '../../api/packageExamples'
 export interface Props {
 	product: Product
 	images: string[]
@@ -27,6 +29,11 @@ const isMulti = images.length > 1
 // 画像の無い npm / VS Code 拡張は、カードの小さい端末を拡大せず、読める大きさの端末パネルを出す
 const showTerminal = images.length === 0 && !!installCmd
 const badge = kind === 'vscode-extension' ? 'VS Code' : 'npm'
+const examples = examplesOf(product)
+const detailLines = (product.detail ?? '')
+	.split('\n')
+	.map((line) => line.trim())
+	.filter((line) => line.length > 0)
 ---
 
 <dialog class="pm" id={id} aria-labelledby={`${id}-title`}>
@@ -87,6 +94,16 @@ const badge = kind === 'vscode-extension' ? 'VS Code' : 'npm'
 		<div class="pm-body">
 			<h3 id={`${id}-title`}>{product.title}</h3>
 			<p class="pm-desc">{product.description}</p>
+			{detailLines.length > 0 && (
+				<div class="pm-detail">
+					{detailLines.map((line) => <p>{line}</p>)}
+				</div>
+			)}
+			{examples.length > 0 && (
+				<div class="pm-examples">
+					{examples.map((example) => <CodeExampleView example={example} variant="modal" />)}
+				</div>
+			)}
 			{installCmd && !showTerminal && (
 				<code class="pm-cmd"><span class="pm-prompt">$</span> {installCmd}</code>
 			)}
@@ -428,6 +445,21 @@ const badge = kind === 'vscode-extension' ? 'VS Code' : 'npm'
 		color: #555;
 		font-size: 0.9rem;
 		line-height: 1.6;
+	}
+
+	.pm-detail {
+		color: #333;
+		font-size: 0.88rem;
+		line-height: 1.7;
+		p {
+			margin: 0;
+		}
+	}
+
+	.pm-examples {
+		display: flex;
+		flex-direction: column;
+		gap: 6px;
 	}
 
 	.pm-cmd {

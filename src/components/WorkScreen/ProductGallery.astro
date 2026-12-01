@@ -59,6 +59,8 @@ const groups = [
 
 	/* カード媒体 → モーダル画像のモーフ。既定 (0.25s / ease) より少し長く、終わりを緩める */
 	::view-transition-group(pm-hero) {
+		/* フェードイン中の半透明なパネル (pm-panel) が上に重なると画像に灰色の膜がかかるので、常に最前面に出す */
+		z-index: 1;
 		animation-duration: 0.38s;
 		animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
 	}
@@ -68,6 +70,18 @@ const groups = [
 		/* 縦横比の違う媒体同士でも引き伸ばさずに重ねる */
 		height: 100%;
 		object-fit: cover;
+	}
+
+	/* 既定の old/new クロスフェードだと途中で両方が半透明になり、後ろのカード一覧が透けて二重に見える
+	   (カードはサムネの切り出し、モーダルは全体と中身も違う)。new を最初から不透明にして位置と大きさだけ動かす。
+	   new が上に重なるので old は見えなくなる */
+	::view-transition-new(pm-hero) {
+		animation: none;
+	}
+
+	::view-transition-old(pm-hero) {
+		animation: none;
+		opacity: 0;
 	}
 
 	::view-transition-old(root),
@@ -142,5 +156,11 @@ const groups = [
 	}
 	.grid-XS {
 		grid-template-columns: repeat(auto-fill, minmax(105px, 1fr));
+	}
+
+	/* S の package は入出力例 2 行だけの横長カード。幅を取って 1 行に収まる量を増やす
+	   (縦は ProductMedia の is-compact が詰める)。260px なら 960px 幅で 3 列、例の呼び出しも大半が入る */
+	.group[data-group='packages'] .grid-S {
+		grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
 	}
 </style>
