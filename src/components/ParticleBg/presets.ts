@@ -15,6 +15,8 @@ export type ParticlePreset = {
 	asterSpawn?: boolean
 	// 背景が暗い preset。箱の中の文字を明るい色にする (index.astro の .night)
 	night?: boolean
+	// 指定したミリ秒ごとに 1 種だけ引力行列の行を引き直す (mutation.ts)
+	mutateEveryMs?: number
 }
 
 // screen は Profile〜Footer をまとめて包む (左右余白の gutter 用)
@@ -41,4 +43,6 @@ export const PROFILE_PRESET: ParticlePreset = {
 	weekColors: true,
 	asterSpawn: true,
 	night: true,
+	// 16.1 秒はユーザー指定の間隔
+	mutateEveryMs: 16_100,
 }

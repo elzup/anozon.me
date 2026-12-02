@@ -1,5 +1,8 @@
 ---
+import { Icon } from 'astro-icon/components'
 import type { ParticlePreset } from './presets'
+
+const REPO_URL = 'https://github.com/elzup/particle-life-bg'
 
 export interface Props {
 	preset?: ParticlePreset
@@ -33,13 +36,20 @@ const { count, ...attrs } = preset?.params ?? {}
 				data-mobile={JSON.stringify(preset.mobile ?? {})}
 				data-week-colors={preset.weekColors ? '' : undefined}
 				data-aster-spawn={preset.asterSpawn ? '' : undefined}
+				data-mutate-ms={preset.mutateEveryMs}
 			/>
 			<div class="body">
 				<slot />
 			</div>
 			<aside class="params" aria-label="particle parameters">
 				<span class="params-badge">params</span>
-				<div class="params-panel" data-param-panel />
+				<div class="params-panel">
+					<div data-param-panel />
+					<a class="params-repo" href={REPO_URL} target="_blank" rel="noopener noreferrer">
+						<Icon name="mdi:github" aria-hidden="true" />
+						particle-life-bg
+					</a>
+				</div>
 			</aside>
 		</div>
 	) : (
@@ -52,6 +62,21 @@ const { count, ...attrs } = preset?.params ?? {}
 	import { applyResponsive } from './responsive'
 	import { createAsterSpawn } from './asterSpawn'
 	import { weekTypeColors } from './weekColor'
+	import { mutateRow, pickMutationType } from './mutation'
+
+	type MutableParticleElement = HTMLElement & { matrix: number[][] }
+
+	/** data-mutate-ms ごとに 1 種だけ引力行列の行を引き直す。表は hover 時に el.matrix を読み直すので変異後の値が出る */
+	const startMutation = (el: HTMLElement) => {
+		const intervalMs = Number(el.dataset.mutateMs)
+		if (!Number.isFinite(intervalMs) || intervalMs <= 0) return
+		const target = el as MutableParticleElement
+		setInterval(() => {
+			const matrix = target.matrix
+			if (matrix.length === 0) return
+			target.matrix = mutateRow(matrix, pickMutationType(matrix.length))
+		}, intervalMs)
+	}
 
 	const elements = [...document.querySelectorAll<HTMLElement>('particle-life-bg[data-base-count]')]
 
@@ -75,6 +100,7 @@ const { count, ...attrs } = preset?.params ?? {}
 		.then(() => customElements.whenDefined('particle-life-bg'))
 		.then(() =>
 			elements.forEach((el) => {
+				startMutation(el)
 				const params = el.parentElement?.querySelector<HTMLElement>(':scope > .params')
 				const panel = params?.querySelector<HTMLElement>('[data-param-panel]')
 				if (!params || !panel) return
@@ -165,6 +191,33 @@ const { count, ...attrs } = preset?.params ?? {}
 
 	.params-panel :global(p) {
 		margin: 0 0 4px;
+	}
+
+	/* 白い板の上のリンク。共通の a (黒) と .night の明るい文字のどちらにも引きずられないよう全状態で色を決める */
+	.params-repo {
+		display: inline-flex;
+		align-items: center;
+		gap: 3px;
+		margin-top: 4px;
+		color: #555;
+		background: transparent;
+		text-decoration: underline;
+		text-underline-offset: 2px;
+		&:hover,
+		&:active {
+			color: #000;
+			background: transparent;
+		}
+		&:focus-visible {
+			color: #000;
+			outline: 2px solid #333;
+			outline-offset: 1px;
+		}
+		/* svg は astro-icon 側の要素なので scoped のセレクタが届かない */
+		& :global(svg) {
+			width: 12px;
+			height: 12px;
+		}
 	}
 
 	.params-panel :global(table) {
