@@ -1,0 +1,44 @@
+---
+// waiwaiwiki の年表ボード「elzup の開発環境 変遷 (2014〜)」の埋め込み
+import Screen from '../Screen/index.astro'
+
+const EMBED_ORIGIN = 'https://waiwaiwiki.com'
+const EMBED_URL = `${EMBED_ORIGIN}/embed/b/env-history`
+---
+
+<Screen id="env-history" title="History" description="開発環境の変遷" width={960}>
+	<iframe
+		id="waiwai-env-history"
+		src={EMBED_URL}
+		title="elzup の開発環境 変遷 (2014〜) | waiwaiwiki"
+		loading="lazy"
+		data-origin={EMBED_ORIGIN}
+	></iframe>
+</Screen>
+
+<script>
+	// 埋め込み側が自分の高さを postMessage で知らせてくるので iframe を合わせる (内部スクロールを出さない)
+	const frame = document.getElementById('waiwai-env-history')
+	if (frame instanceof HTMLIFrameElement) {
+		const origin = frame.dataset.origin
+		addEventListener('message', (event) => {
+			// 他オリジンからの偽メッセージで高さを書き換えられないよう送信元を固定する
+			if (event.origin !== origin) return
+			if (event.data?.type !== 'waiwaiwiki:embed-height') return
+			const height = Number(event.data.height)
+			if (Number.isFinite(height) && height > 0) frame.style.height = `${height}px`
+		})
+	}
+</script>
+
+<style>
+	iframe {
+		display: block;
+		width: 100%;
+		/* 高さの通知が届くまでの仮の高さ (元の埋め込みコードの既定値) */
+		height: 600px;
+		border: 0;
+		border-radius: 8px;
+		background: #fff;
+	}
+</style>
